@@ -1,0 +1,15 @@
+# Python 3.14. Versions are those of the environment that produced outputs/.
+# Imported directly by the scripts
+pandas==3.0.6
+numpy==2.5.3
+matplotlib==3.11.2
+scikit-learn==1.9.1
+pillow==12.3.0
+huggingface_hub==1.33.0
+sacrebleu==2.6.0
+# 0.3.12 is the version recorded in the bs_hash column of outputs/part3/results.csv
+bert-score==0.3.12
+# Runtime dependencies (not imported directly)
+pyarrow==25.0.1          # pandas.read_parquet in eda.py and mmcqa_eval.py
+torch==2.11.0            # bert-score backend (CUDA 12.8 build used locally)
+transformers==5.18.0     # bert-score backend; version recorded in bs_hash

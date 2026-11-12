@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{English} & \multicolumn{2}{c}{MSA} & \multicolumn{2}{c}{Egyptian} & \multicolumn{2}{c}{Levantine} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+System & F1 & resc. & F1 & resc. & F1 & resc. & F1 & resc. \\
+\midrule
+Random train answer (chance) & 0.8533 & 0.000 & 0.6753 & 0.000 & 0.6757 & 0.000 & 0.6720 & 0.000 \\
+Copy the question & 0.8841 & 0.210 & 0.6926 & 0.053 & 0.6905 & 0.046 & 0.6873 & 0.047 \\
+A1: nearest train answer & 0.8947 & 0.282 & 0.7432 & 0.209 & 0.7340 & 0.180 & \textbf{0.7367} & 0.197 \\
+A2: reranker & 0.8954 & 0.287 & 0.7426 & 0.207 & 0.7341 & 0.180 & 0.7356 & 0.194 \\
+A2: reranker, no pivot & -- & -- & 0.7409 & 0.202 & \textbf{0.7342} & 0.181 & 0.7340 & 0.189 \\
+B: Qwen2.5-VL-3B, text only & 0.8835 & 0.206 & 0.7205 & 0.139 & 0.6937 & 0.056 & 0.7113 & 0.120 \\
+B: Qwen2.5-VL-3B, with image & \textbf{0.9202} & 0.456 & \textbf{0.7530} & 0.239 & 0.7214 & 0.141 & 0.7284 & 0.172 \\
+\midrule
+\textit{Oracle, best of top 20} & 0.9120 & 0.400 & 0.7780 & 0.316 & 0.7679 & 0.284 & 0.7726 & 0.307 \\
+\bottomrule
+\end{tabular}

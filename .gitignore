@@ -1,0 +1,33 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/.cache/
+.cache/
+
+# media and archives (downloaded from Hugging Face, never committed)
+images/
+audio/
+*.zip
+
+# model weights, checkpoints, LoRA adapters, training logs
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+adapters/
+assignment2/artifacts/
+runs/
+wandb/
+
+# Kaggle side: staged dataset folder, smoke-test outputs
+kaggle_dataset/
+outputs/part3/preds_b_smoke/
+assignment2/predictions/smoke/
+
+# organiser scorer, cloned at a pinned commit (see assignment2/CONTRACT.md)
+third_party/

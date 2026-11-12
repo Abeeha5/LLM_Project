@@ -1,0 +1,9 @@
+system,lang,empty,no_final_punct,sec_per_item,wrong_language
+b_qwen3b_image,en,0.0,0.031,1.1990319999999999,
+b_qwen3b_textonly,en,0.0,0.102,0.5155040000000001,
+b_qwen3b_image,msa,0.0,0.02,1.351536,0.001
+b_qwen3b_textonly,msa,0.0,0.061,0.7312960000000001,0.001
+b_qwen3b_image,arz,0.0,0.022,1.314408,0.001
+b_qwen3b_textonly,arz,0.0,0.025,0.6594159999999999,0.0
+b_qwen3b_image,ajp,0.0,0.023,1.3292559999999998,0.002
+b_qwen3b_textonly,ajp,0.0,0.049,0.696664,0.0
