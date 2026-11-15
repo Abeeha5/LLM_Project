@@ -1,0 +1,32 @@
+{
+  "result": [
+    {
+      "msa": {
+        "BERTScore-F1": 0.705376,
+        "BERTScore-P": 0.707911,
+        "BERTScore-R": 0.70495,
+        "BLEU": 10.6692,
+        "ROUGE-L": 0.172035,
+        "Coverage": 1.0
+      }
+    }
+  ],
+  "submission_result": {
+    "BERTScore-F1": 0.705376,
+    "BERTScore-P": 0.707911,
+    "BERTScore-R": 0.70495,
+    "BLEU": 10.6692,
+    "ROUGE-L": 0.172035,
+    "Coverage": 1.0
+  },
+  "submission_metadata": {
+    "phase": "heldout",
+    "language": "msa",
+    "n_items": 500,
+    "n_empty": 0,
+    "duration_s": 63.1,
+    "f1_per_country": {
+      "?": 0.7054
+    }
+  }
+}
