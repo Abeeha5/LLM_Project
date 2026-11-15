@@ -1,0 +1,9 @@
+track,split,n,check,share_ok,share_arabic,share_latin_only,empty
+en,heldout,500,latin_only,0.996,0.004,0.996,0
+en,dev,1000,latin_only,0.997,0.003,0.997,0
+arz,heldout,500,has_arabic,1.0,1.0,0.0,0
+arz,dev,1000,has_arabic,1.0,1.0,0.0,0
+msa,heldout,500,has_arabic,1.0,1.0,0.0,0
+msa,dev,1000,has_arabic,1.0,1.0,0.0,0
+ajp,heldout,500,has_arabic,1.0,1.0,0.0,0
+ajp,dev,1000,has_arabic,1.0,1.0,0.0,0

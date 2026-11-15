@@ -132,15 +132,23 @@ Example:
 
 - **Name.** `mmcqa-a2-inputs`. It is private: the data is CC-BY-NC-4.0, and we do not redistribute it
   publicly.
-- **Contents.** Built locally into `kaggle_dataset/` (git-ignored), then uploaded as a new version:
+- **Build.** `python assignment2/scripts/pack_kaggle_inputs.py` writes `kaggle_upload/mmcqa-a2-inputs.zip`
+  (git-ignored), which is uploaded as a new version of the Dataset. Paths inside the zip mirror the repo:
 
   ```
-  kaggle_dataset/
-    data/qa/mena/{train,dev,devtest}_{en,msa,arz,ajp}.parquet
-    outputs/flags/quality_flags.csv
-    assignment2/config.yaml
-    assignment2/splits/*.txt
+  data/qa/mena/{train,dev,devtest}_{en,msa,arz,ajp}.parquet   local copies (train/dev keep the metadata columns)
+  outputs/flags/quality_flags.csv
+  assignment2/config.yaml
+  assignment2/CONTRACT.md
+  assignment2/splits/*.txt
+  assignment2/scripts/{a2_common,train_lora,generate,kaggle_pipeline,kaggle_summary}.py   + their local imports
+  fetch_data.py                                              HF repo id and image archive names
+  manifest.json                                              sha256 of every file, code hash, build time
   ```
+
+- **Layout on Kaggle.** The notebook copies `assignment2/` and `fetch_data.py` to `/kaggle/working/code`
+  (`MMCQA_ROOT`). The data stays in the Dataset mount, or in `/tmp` if the zip has to be unpacked
+  (`MMCQA_DATA_ROOT`), so it is never saved as notebook output.
 
 - **Images are not in the Dataset.** The notebook downloads them from Hugging Face itself (Internet on), with
   `hf_hub_download("QCRI/MMCQA-SemEval27", "archives/images_mena_{split}.zip", repo_type="dataset")`, and
@@ -148,5 +156,7 @@ Example:
   all 10,000 train items on 2026-11-12. The train archive is 1.75 GB.
 - **Metadata columns.** The local parquets keep `country`, `category` and `subcategory`, which the HF files
   dropped on 2026-10-06. They are for slicing results only (rule 2.4).
-- **Records.** Every Kaggle run writes `run_config.json` next to its predictions: the config, package
-  versions, the dataset version and the git commit of this repo. Notebooks write to `/kaggle/working/` only.
+- **Records.** Every training run writes `run_config.json` in its run directory, and every prediction file has
+  a `<system>_<track>.gen_config.json` next to it. Both hold the config, package versions and the sha256 of the
+  scripts (the code hash in `manifest.json`), which identifies the code without git. Notebooks write to
+  `/kaggle/working/` only.

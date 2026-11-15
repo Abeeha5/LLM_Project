@@ -1,0 +1,9 @@
+track,split,train_status,n_train,steps,planned,sec/step,tok/step,train_peak_GB,train_min,scaler_skips,nan_items,final_loss,gen_s/item,gen_peak_GB,fp32_fallbacks,fp32_s/item,rows,expected,rows_ok
+en,heldout,truncated_time_budget,8000,425,500,28.0855,7613.9,9.27,200.3,1,27,0.8033,1.4545,9.12,6,5.787,500,500,True
+en,dev,truncated_time_budget,8000,425,500,28.0855,7613.9,9.27,200.3,1,27,0.8033,1.4484,9.12,4,5.983,1000,1000,True
+arz,heldout,truncated_time_budget,8000,410,500,29.2519,8036.4,9.43,200.1,1,25,1.5342,1.7523,9.15,7,7.45,500,500,True
+arz,dev,truncated_time_budget,8000,410,500,29.2519,8036.4,9.43,200.1,1,25,1.5342,1.7428,9.16,4,6.447,1000,1000,True
+msa,heldout,truncated_time_budget,8000,415,500,28.7429,8033.2,9.41,200.2,1,26,1.2408,1.7962,9.15,6,7.409,500,500,True
+msa,dev,truncated_time_budget,8000,415,500,28.7429,8033.2,9.41,200.2,1,26,1.2408,1.7499,9.15,4,6.682,1000,1000,True
+ajp,heldout,truncated_time_budget,8000,415,500,28.8963,8053.2,9.38,200.2,1,26,1.3407,1.7285,9.15,6,7.448,500,500,True
+ajp,dev,truncated_time_budget,8000,415,500,28.8963,8053.2,9.38,200.2,1,26,1.3407,1.7184,9.14,4,7.19,1000,1000,True

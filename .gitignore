@@ -31,3 +31,10 @@ assignment2/predictions/smoke/
 
 # organiser scorer, cloned at a pinned commit (see assignment2/CONTRACT.md)
 third_party/
+third_party/scorer-venv/
+kaggle_upload/
+
+# downloaded Kaggle output zips (the unzipped run records under kaggle_runs/ stay tracked)
+assignment2/kaggle_runs/**/*.zip
+data/
+__pycache__/

@@ -1,0 +1,23 @@
+# Assignment 2 packages, on top of the A1 requirements (../requirements.txt).
+#
+# Local CPU checks (installed into the A1 .venv on 2026-11-12; Python 3.14, torch 2.11.0+cu128 already there):
+peft==0.21.2
+accelerate==1.15.0
+pytest==9.2.0
+# torchvision is required by the Qwen2.5-VL processor (its video processor). It must match the installed
+# torch build, so it was installed without dependencies from the PyTorch cu128 index:
+#   pip install --no-deps torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# torchvision==0.26.0+cu128
+#
+# transformers: the local .venv has 5.18.0; the tests also pass with 5.16.1, which A1 Baseline B used on Kaggle
+# and which the Kaggle notebook pins:
+# transformers==5.16.1
+#
+# Kaggle only (notebooks/mmcqa_a2_kaggle.ipynb cell 1 installs these; torch/torchvision stay Kaggle's own):
+#   transformers==5.16.1 peft==0.21.2 accelerate==1.15.0 bitsandbytes==0.50.2
+# and then runs `pip uninstall -y torchao`: the Kaggle image ships torchao 0.10.0, which peft 0.21.2 rejects
+# inside get_peft_model (ImportError "only versions above 0.16.0 supported"). Nothing here uses torchao.
+# Kaggle environment of the smoke run: Python 3.13.16, torch 2.11.0+cu130, torchvision 0.26.0+cu130,
+# transformers 5.16.1, peft 0.21.2, accelerate 1.15.0, bitsandbytes 0.50.2 (torchao removed).
+# bitsandbytes==0.50.2 needs torch>=2.4,<3 and Linux/CUDA; it is only used by train_lora.py --qlora.
+# bitsandbytes==0.50.2

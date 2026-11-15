@@ -1,0 +1,281 @@
+== 2026-11-12T21:06:29+00:00 start ajp
+== 2026-11-12T21:06:29+00:00 train ajp
+[ajp] train items 8000 (subset n=8000)
+effective batch 16, optimizer steps 500, warmup 15
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 897.37it/s]
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<09:16,  1.48it/s]Loading weights:   8%|▊         | 63/824 [00:00<00:07, 104.72it/s]Loading weights:  11%|█▏        | 93/824 [00:01<00:06, 113.06it/s]Loading weights:  14%|█▍        | 115/824 [00:01<00:06, 107.89it/s]Loading weights:  16%|█▋        | 135/824 [00:01<00:06, 104.78it/s]Loading weights:  19%|█▉        | 159/824 [00:01<00:05, 115.00it/s]Loading weights:  22%|██▏       | 183/824 [00:01<00:05, 112.31it/s]Loading weights:  25%|██▌       | 207/824 [00:01<00:04, 128.50it/s]Loading weights:  27%|██▋       | 222/824 [00:02<00:04, 127.53it/s]Loading weights:  29%|██▉       | 237/824 [00:02<00:04, 117.41it/s]Loading weights:  31%|███       | 255/824 [00:02<00:04, 119.83it/s]Loading weights:  33%|███▎      | 269/824 [00:02<00:04, 118.31it/s]Loading weights:  35%|███▌      | 291/824 [00:02<00:04, 122.48it/s]Loading weights:  37%|███▋      | 304/824 [00:02<00:04, 124.08it/s]Loading weights:  40%|███▉      | 327/824 [00:02<00:03, 127.37it/s]Loading weights:  41%|████▏     | 341/824 [00:03<00:03, 123.42it/s]Loading weights:  43%|████▎     | 354/824 [00:03<00:03, 122.51it/s]Loading weights:  46%|████▌     | 375/824 [00:03<00:03, 137.50it/s]Loading weights:  47%|████▋     | 389/824 [00:03<00:03, 129.39it/s]Loading weights:  49%|████▉     | 403/824 [00:03<00:03, 118.48it/s]Loading weights:  51%|█████▏    | 423/824 [00:03<00:03, 124.51it/s]Loading weights:  60%|█████▉    | 492/824 [00:03<00:01, 259.20it/s]Loading weights:  67%|██████▋   | 552/824 [00:03<00:00, 343.60it/s]Loading weights:  75%|███████▍  | 615/824 [00:04<00:00, 418.47it/s]Loading weights:  82%|████████▏ | 674/824 [00:04<00:00, 461.94it/s]Loading weights:  89%|████████▊ | 730/824 [00:04<00:00, 483.70it/s]Loading weights:  97%|█████████▋| 798/824 [00:04<00:00, 538.69it/s]Loading weights: 100%|██████████| 824/824 [00:04<00:00, 185.62it/s]
+adapted modules 252 (none under visual), e.g. ['model.language_model.layers.0.self_attn.q_proj', 'model.language_model.layers.0.self_attn.k_proj'] ... model.language_model.layers.35.mlp.down_proj
+trainable params 29,933,568 of 3,784,556,544 (0.791%)
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+step 10/500 loss 2.3206129051744937 lr 6.67e-05 scaler-skipped 1 skipped items 0 28.74s/step
+step 12: non-finite loss (nan) on ['b0868d210a21'], micro-batch skipped
+step 17: non-finite loss (nan) on ['8357eb676736'], micro-batch skipped
+step 20/500 loss 2.172292674879233 lr 1.00e-04 scaler-skipped 1 skipped items 2 28.55s/step
+step 30/500 loss 1.9813602654263378 lr 9.98e-05 scaler-skipped 1 skipped items 2 28.78s/step
+step 38: non-finite loss (nan) on ['3e5958a977b0'], micro-batch skipped
+step 40/500 loss 1.9600031126787265 lr 9.93e-05 scaler-skipped 1 skipped items 3 28.93s/step
+step 41: non-finite loss (nan) on ['109faf55f1a6'], micro-batch skipped
+step 43: non-finite loss (nan) on ['cef5a960743a'], micro-batch skipped
+step 46: non-finite loss (nan) on ['e1ab59c0a8e6'], micro-batch skipped
+step 50/500 loss 1.7336265476544699 lr 9.87e-05 scaler-skipped 1 skipped items 6 29.10s/step
+step 60/500 loss 1.7456515934318304 lr 9.79e-05 scaler-skipped 1 skipped items 6 29.17s/step
+step 70/500 loss 1.6898390609771012 lr 9.69e-05 scaler-skipped 1 skipped items 6 29.27s/step
+step 79: non-finite loss (nan) on ['2fd57cb20c82'], micro-batch skipped
+step 80/500 loss 1.7061479259158177 lr 9.56e-05 scaler-skipped 1 skipped items 7 29.12s/step
+step 90/500 loss 1.6102596908807754 lr 9.42e-05 scaler-skipped 1 skipped items 7 29.22s/step
+step 100/500 loss 1.5610883433371783 lr 9.26e-05 scaler-skipped 1 skipped items 7 29.01s/step
+step 110/500 loss 1.5846897054463625 lr 9.08e-05 scaler-skipped 1 skipped items 7 29.08s/step
+step 120/500 loss 1.6152705579064786 lr 8.89e-05 scaler-skipped 1 skipped items 7 29.14s/step
+step 129: non-finite loss (nan) on ['13a9b53f5046'], micro-batch skipped
+step 130/500 loss 1.4877711528788011 lr 8.68e-05 scaler-skipped 1 skipped items 8 29.04s/step
+step 131: non-finite loss (nan) on ['774557465474'], micro-batch skipped
+step 134: non-finite loss (nan) on ['34e8582743da'], micro-batch skipped
+step 136: non-finite loss (nan) on ['2b2a965a4fa4'], micro-batch skipped
+step 140/500 loss 1.550822613829126 lr 8.45e-05 scaler-skipped 1 skipped items 11 28.71s/step
+step 150/500 loss 1.4999423610046505 lr 8.21e-05 scaler-skipped 1 skipped items 11 28.97s/step
+step 154: non-finite loss (nan) on ['5840c7c90942'], micro-batch skipped
+step 160/500 loss 1.492198854504774 lr 7.95e-05 scaler-skipped 1 skipped items 12 28.87s/step
+step 170/500 loss 1.5164031159132718 lr 7.68e-05 scaler-skipped 1 skipped items 12 29.07s/step
+step 180/500 loss 1.4924497976899147 lr 7.41e-05 scaler-skipped 1 skipped items 12 29.15s/step
+step 188: non-finite loss (nan) on ['467209db1349'], micro-batch skipped
+step 190/500 loss 1.4261376078054309 lr 7.12e-05 scaler-skipped 1 skipped items 13 28.77s/step
+step 196: non-finite loss (nan) on ['0f66a2f2533a'], micro-batch skipped
+step 199: non-finite loss (nan) on ['55dcacc99b79'], micro-batch skipped
+step 200/500 loss 1.4712988201963406 lr 6.82e-05 scaler-skipped 1 skipped items 15 28.72s/step
+step 210/500 loss 1.4875483724055811 lr 6.51e-05 scaler-skipped 1 skipped items 15 29.13s/step
+step 220/500 loss 1.4202294431626796 lr 6.20e-05 scaler-skipped 1 skipped items 15 28.66s/step
+step 230/500 loss 1.4490016823634506 lr 5.89e-05 scaler-skipped 1 skipped items 15 28.75s/step
+step 240/500 loss 1.4475394191220403 lr 5.57e-05 scaler-skipped 1 skipped items 15 28.81s/step
+step 250/500 loss 1.455395534262061 lr 5.24e-05 scaler-skipped 1 skipped items 15 28.87s/step
+step 260/500 loss 1.3855113389901816 lr 4.92e-05 scaler-skipped 1 skipped items 15 28.83s/step
+step 270/500 loss 1.4228566449135542 lr 4.60e-05 scaler-skipped 1 skipped items 15 28.84s/step
+step 272: non-finite loss (nan) on ['42a5855cf128'], micro-batch skipped
+step 274: non-finite loss (nan) on ['6c28a4034175'], micro-batch skipped
+step 280/500 loss 1.3492950168686608 lr 4.27e-05 scaler-skipped 1 skipped items 17 28.60s/step
+step 281: non-finite loss (nan) on ['e58fd97a19d6'], micro-batch skipped
+step 290/500 loss 1.3989813281075718 lr 3.96e-05 scaler-skipped 1 skipped items 18 28.76s/step
+step 300/500 loss 1.3613846137188375 lr 3.64e-05 scaler-skipped 1 skipped items 18 28.79s/step
+step 310/500 loss 1.3577380681876092 lr 3.33e-05 scaler-skipped 1 skipped items 18 28.82s/step
+step 312: non-finite loss (nan) on ['8788d8857865'], micro-batch skipped
+step 318: non-finite loss (nan) on ['cd42653db8df'], micro-batch skipped
+step 320/500 loss 1.3896908448388179 lr 3.03e-05 scaler-skipped 1 skipped items 20 28.51s/step
+step 327: non-finite loss (nan) on ['31259f465b1c'], micro-batch skipped
+step 330/500 loss 1.4123109924405193 lr 2.74e-05 scaler-skipped 1 skipped items 21 28.94s/step
+step 340/500 loss 1.3829135443083942 lr 2.45e-05 scaler-skipped 1 skipped items 21 28.94s/step
+step 347: non-finite loss (nan) on ['dc944a11337c'], micro-batch skipped
+step 350/500 loss 1.3791817987958592 lr 2.18e-05 scaler-skipped 1 skipped items 22 28.70s/step
+step 360/500 loss 1.3899345939047634 lr 1.92e-05 scaler-skipped 1 skipped items 22 29.02s/step
+step 370: non-finite loss (nan) on ['28e18489a264'], micro-batch skipped
+step 370/500 loss 1.422743762495617 lr 1.67e-05 scaler-skipped 1 skipped items 23 28.81s/step
+step 376: non-finite loss (nan) on ['ebd88887f5b7'], micro-batch skipped
+step 380/500 loss 1.3009137794468553 lr 1.44e-05 scaler-skipped 1 skipped items 24 28.72s/step
+step 382: non-finite loss (nan) on ['798b5e09246c'], micro-batch skipped
+step 390/500 loss 1.3827941164125999 lr 1.22e-05 scaler-skipped 1 skipped items 25 28.70s/step
+step 400/500 loss 1.3504043054766952 lr 1.01e-05 scaler-skipped 1 skipped items 25 29.00s/step
+step 410/500 loss 1.3857523370534182 lr 8.26e-06 scaler-skipped 1 skipped items 25 28.96s/step
+step 412: non-finite loss (nan) on ['e80c476802ce'], micro-batch skipped
+step 415/500 loss 1.35276237214605 lr 7.39e-06 scaler-skipped 1 skipped items 26 28.63s/step
+time budget of 200.0 min reached after step 415/500 (200.2 min); saving and stopping
+truncated_time_budget: /kaggle/working/runs/lora_r16_n8000_ajp/adapter_final  steps 415/500  final loss 1.3406588397920132  wall 12010.1s
+== 2026-11-13T00:26:41+00:00 generate-heldout ajp
+[ajp/heldout] lora_r16_n8000: 500 ids, 0 already written, 500 to do
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 868.39it/s]
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<11:36,  1.18it/s]Loading weights:   9%|▉         | 75/824 [00:01<00:07, 99.57it/s]Loading weights:  12%|█▎        | 103/824 [00:01<00:06, 105.62it/s]Loading weights:  15%|█▌        | 124/824 [00:01<00:06, 109.22it/s]Loading weights:  18%|█▊        | 147/824 [00:01<00:05, 124.77it/s]Loading weights:  20%|██        | 165/824 [00:01<00:05, 115.70it/s]Loading weights:  22%|██▏       | 183/824 [00:01<00:05, 120.98it/s]Loading weights:  24%|██▍       | 198/824 [00:01<00:05, 122.22it/s]Loading weights:  26%|██▌       | 212/824 [00:02<00:04, 122.58it/s]Loading weights:  28%|██▊       | 231/824 [00:02<00:05, 109.83it/s]Loading weights:  31%|███       | 255/824 [00:02<00:04, 125.74it/s]Loading weights:  34%|███▍      | 279/824 [00:02<00:04, 126.33it/s]Loading weights:  37%|███▋      | 303/824 [00:02<00:03, 134.34it/s]Loading weights:  38%|███▊      | 317/824 [00:02<00:04, 125.20it/s]Loading weights:  41%|████      | 339/824 [00:03<00:03, 131.35it/s]Loading weights:  44%|████▍     | 363/824 [00:03<00:03, 124.87it/s]Loading weights:  47%|████▋     | 387/824 [00:03<00:03, 116.98it/s]Loading weights:  50%|████▉     | 411/824 [00:03<00:03, 130.93it/s]Loading weights:  52%|█████▏    | 428/824 [00:03<00:02, 138.60it/s]Loading weights:  61%|██████    | 500/824 [00:03<00:01, 263.57it/s]Loading weights:  68%|██████▊   | 562/824 [00:03<00:00, 347.36it/s]Loading weights:  76%|███████▋  | 630/824 [00:04<00:00, 422.21it/s]Loading weights:  84%|████████▍ | 692/824 [00:04<00:00, 473.39it/s]Loading weights:  92%|█████████▏| 760/824 [00:04<00:00, 521.06it/s]Loading weights: 100%|█████████▉| 821/824 [00:04<00:00, 471.29it/s]Loading weights: 100%|██████████| 824/824 [00:04<00:00, 185.81it/s]
+  8/500  1.77 s/item
+  16/500  1.59 s/item
+  24/500  1.75 s/item
+  32/500  1.80 s/item
+  40/500  1.55 s/item
+  48/500  1.99 s/item
+  56/500  1.85 s/item
+  64/500  1.86 s/item
+  72/500  1.98 s/item
+  80/500  1.49 s/item
+  88/500  1.54 s/item
+  96/500  1.55 s/item
+  104/500  1.58 s/item
+  112/500  1.68 s/item
+  120/500  1.57 s/item
+  128/500  1.63 s/item
+  136/500  1.70 s/item
+  144/500  1.51 s/item
+  152/500  1.75 s/item
+  160/500  1.82 s/item
+  168/500  1.63 s/item
+  176/500  1.64 s/item
+  184/500  1.99 s/item
+  192/500  1.65 s/item
+  200/500  1.74 s/item
+  208/500  1.62 s/item
+  216/500  1.65 s/item
+  224/500  2.04 s/item
+  232/500  1.54 s/item
+  240/500  1.89 s/item
+  248/500  2.30 s/item
+  256/500  1.79 s/item
+  264/500  1.59 s/item
+  272/500  1.48 s/item
+  280/500  1.72 s/item
+  288/500  1.83 s/item
+  296/500  1.73 s/item
+  304/500  1.73 s/item
+  312/500  1.67 s/item
+  320/500  1.88 s/item
+  328/500  1.72 s/item
+  336/500  1.71 s/item
+  344/500  1.71 s/item
+  352/500  1.99 s/item
+  360/500  1.62 s/item
+  368/500  1.49 s/item
+  376/500  1.77 s/item
+  384/500  1.70 s/item
+  392/500  1.69 s/item
+  400/500  1.67 s/item
+  408/500  1.50 s/item
+  416/500  1.75 s/item
+  424/500  1.99 s/item
+  432/500  1.66 s/item
+  440/500  1.78 s/item
+  448/500  1.51 s/item
+  456/500  1.86 s/item
+  464/500  1.65 s/item
+  472/500  1.84 s/item
+  480/500  1.62 s/item
+  488/500  1.67 s/item
+  496/500  1.55 s/item
+  500/500  3.09 s/item
+wrote /kaggle/working/outputs/predictions/heldout/lora_r16_n8000_ajp.jsonl (500 rows); 6 ids need the float32 fix -> lora_r16_n8000_ajp.jsonl.needs_fp32.txt
+== 2026-11-13T00:41:26+00:00 generate-dev ajp
+[ajp/dev] lora_r16_n8000: 1000 ids, 0 already written, 1000 to do
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 800.59it/s]
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<10:10,  1.35it/s]Loading weights:   8%|▊         | 63/824 [00:00<00:07, 95.31it/s]Loading weights:  11%|█         | 90/824 [00:01<00:07, 104.23it/s]Loading weights:  13%|█▎        | 110/824 [00:01<00:05, 120.13it/s]Loading weights:  16%|█▌        | 130/824 [00:01<00:06, 110.47it/s]Loading weights:  18%|█▊        | 147/824 [00:01<00:06, 112.80it/s]Loading weights:  20%|█▉        | 162/824 [00:01<00:05, 116.22it/s]Loading weights:  22%|██▏       | 183/824 [00:01<00:05, 125.15it/s]Loading weights:  24%|██▍       | 198/824 [00:01<00:04, 129.45it/s]Loading weights:  26%|██▌       | 213/824 [00:02<00:05, 117.70it/s]Loading weights:  28%|██▊       | 231/824 [00:02<00:05, 114.32it/s]Loading weights:  30%|██▉       | 244/824 [00:02<00:04, 116.20it/s]Loading weights:  31%|███       | 257/824 [00:02<00:04, 114.70it/s]Loading weights:  34%|███▍      | 279/824 [00:02<00:04, 128.41it/s]Loading weights:  36%|███▌      | 293/824 [00:02<00:04, 116.05it/s]Loading weights:  38%|███▊      | 315/824 [00:02<00:04, 115.75it/s]Loading weights:  41%|████      | 339/824 [00:03<00:04, 117.25it/s]Loading weights:  44%|████▍     | 363/824 [00:03<00:03, 134.22it/s]Loading weights:  46%|████▌     | 377/824 [00:03<00:03, 132.90it/s]Loading weights:  47%|████▋     | 391/824 [00:03<00:03, 117.99it/s]Loading weights:  50%|████▉     | 411/824 [00:03<00:03, 114.38it/s]Loading weights:  56%|█████▌    | 462/824 [00:03<00:01, 194.95it/s]Loading weights:  64%|██████▍   | 530/824 [00:03<00:00, 303.98it/s]Loading weights:  72%|███████▏  | 590/824 [00:04<00:00, 374.66it/s]Loading weights:  80%|████████  | 663/824 [00:04<00:00, 460.50it/s]Loading weights:  87%|████████▋ | 720/824 [00:04<00:00, 489.67it/s]Loading weights:  96%|█████████▌| 792/824 [00:04<00:00, 544.17it/s]Loading weights: 100%|██████████| 824/824 [00:04<00:00, 185.22it/s]
+  8/1000  1.71 s/item
+  16/1000  1.57 s/item
+  24/1000  1.95 s/item
+  32/1000  1.64 s/item
+  40/1000  1.61 s/item
+  48/1000  1.70 s/item
+  56/1000  1.93 s/item
+  64/1000  1.69 s/item
+  72/1000  1.80 s/item
+  80/1000  1.55 s/item
+  88/1000  1.81 s/item
+  96/1000  1.76 s/item
+  104/1000  1.93 s/item
+  112/1000  1.56 s/item
+  120/1000  1.82 s/item
+  128/1000  1.79 s/item
+  136/1000  1.63 s/item
+  144/1000  1.71 s/item
+  152/1000  1.50 s/item
+  160/1000  1.68 s/item
+  168/1000  1.53 s/item
+  176/1000  1.87 s/item
+  184/1000  1.56 s/item
+  192/1000  1.59 s/item
+  200/1000  1.74 s/item
+  208/1000  1.97 s/item
+  216/1000  1.59 s/item
+  224/1000  1.83 s/item
+  232/1000  1.68 s/item
+  240/1000  1.57 s/item
+  248/1000  1.71 s/item
+  256/1000  1.66 s/item
+  264/1000  1.82 s/item
+  272/1000  1.77 s/item
+  280/1000  1.51 s/item
+  288/1000  1.66 s/item
+  296/1000  1.69 s/item
+  304/1000  1.64 s/item
+  312/1000  1.81 s/item
+  320/1000  1.59 s/item
+  328/1000  1.81 s/item
+  336/1000  1.51 s/item
+  344/1000  1.64 s/item
+  352/1000  1.76 s/item
+  360/1000  1.99 s/item
+  368/1000  1.64 s/item
+  376/1000  1.75 s/item
+  384/1000  1.49 s/item
+  392/1000  1.73 s/item
+  400/1000  1.68 s/item
+  408/1000  1.49 s/item
+  416/1000  1.86 s/item
+  424/1000  1.69 s/item
+  432/1000  1.58 s/item
+  440/1000  1.80 s/item
+  448/1000  1.72 s/item
+  456/1000  1.68 s/item
+  464/1000  1.76 s/item
+  472/1000  1.76 s/item
+  480/1000  1.53 s/item
+  488/1000  1.89 s/item
+  496/1000  1.65 s/item
+  504/1000  1.77 s/item
+  512/1000  1.98 s/item
+  520/1000  1.60 s/item
+  528/1000  1.81 s/item
+  536/1000  1.64 s/item
+  544/1000  1.76 s/item
+  552/1000  1.82 s/item
+  560/1000  1.67 s/item
+  568/1000  1.83 s/item
+  576/1000  1.82 s/item
+  584/1000  1.72 s/item
+  592/1000  1.52 s/item
+  600/1000  1.88 s/item
+  608/1000  1.61 s/item
+  616/1000  1.77 s/item
+  624/1000  1.81 s/item
+  632/1000  1.52 s/item
+  640/1000  1.85 s/item
+  648/1000  1.69 s/item
+  656/1000  1.73 s/item
+  664/1000  1.79 s/item
+  672/1000  1.64 s/item
+  680/1000  1.98 s/item
+  688/1000  1.83 s/item
+  696/1000  1.58 s/item
+  704/1000  1.61 s/item
+  712/1000  1.62 s/item
+  720/1000  1.99 s/item
+  728/1000  1.54 s/item
+  736/1000  1.71 s/item
+  744/1000  2.00 s/item
+  752/1000  1.82 s/item
+  760/1000  1.72 s/item
+  768/1000  1.95 s/item
+  776/1000  1.51 s/item
+  784/1000  1.93 s/item
+  792/1000  1.96 s/item
+  800/1000  1.72 s/item
+  808/1000  1.79 s/item
+  816/1000  1.96 s/item
+  824/1000  1.69 s/item
+  832/1000  1.60 s/item
+  840/1000  1.48 s/item
+  848/1000  1.70 s/item
+  856/1000  1.83 s/item
+  864/1000  1.71 s/item
+  872/1000  1.84 s/item
+  880/1000  1.57 s/item
+  888/1000  1.60 s/item
+  896/1000  1.52 s/item
+  904/1000  1.75 s/item
+  912/1000  1.77 s/item
+  920/1000  1.92 s/item
+  928/1000  1.76 s/item
+  936/1000  1.54 s/item
+  944/1000  1.70 s/item
+  952/1000  1.78 s/item
+  960/1000  1.59 s/item
+  968/1000  1.35 s/item
+  976/1000  1.87 s/item
+  984/1000  1.67 s/item
+  992/1000  1.61 s/item
+  1000/1000  1.93 s/item
+wrote /kaggle/working/outputs/predictions/dev/lora_r16_n8000_ajp.jsonl (1000 rows); 4 ids need the float32 fix -> lora_r16_n8000_ajp.jsonl.needs_fp32.txt
+== 2026-11-13T01:10:24+00:00 done ajp

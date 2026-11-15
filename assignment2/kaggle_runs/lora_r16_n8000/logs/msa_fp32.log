@@ -1,0 +1,19 @@
+lora_r16_n8000_msa.jsonl (heldout): 6 ids to regenerate in float32
+lora_r16_n8000_msa.jsonl (dev): 4 ids to regenerate in float32
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1015.32it/s]
+Loading weights:   0%|          | 0/824 [00:00<?, ?it/s]Loading weights:   0%|          | 1/824 [00:00<11:12,  1.22it/s]Loading weights:   8%|▊         | 63/824 [00:00<00:08, 87.30it/s]Loading weights:  11%|█         | 88/824 [00:01<00:08, 90.75it/s]Loading weights:  13%|█▎        | 111/824 [00:01<00:07, 91.05it/s]Loading weights:  16%|█▋        | 135/824 [00:01<00:06, 101.53it/s]Loading weights:  18%|█▊        | 150/824 [00:01<00:06, 104.69it/s]Loading weights:  20%|█▉        | 164/824 [00:01<00:06, 95.68it/s] Loading weights:  22%|██▏       | 183/824 [00:02<00:06, 98.18it/s]Loading weights:  24%|██▎       | 195/824 [00:02<00:06, 102.23it/s]Loading weights:  25%|██▌       | 207/824 [00:02<00:06, 96.80it/s] Loading weights:  27%|██▋       | 220/824 [00:02<00:05, 102.85it/s]Loading weights:  28%|██▊       | 232/824 [00:02<00:06, 91.46it/s] Loading weights:  31%|███       | 252/824 [00:02<00:04, 115.38it/s]Loading weights:  32%|███▏      | 265/824 [00:02<00:05, 100.28it/s]Loading weights:  34%|███▍      | 279/824 [00:03<00:05, 92.38it/s] Loading weights:  36%|███▌      | 293/824 [00:03<00:05, 98.20it/s]Loading weights:  37%|███▋      | 304/824 [00:03<00:06, 85.86it/s]Loading weights:  40%|███▉      | 327/824 [00:03<00:05, 91.55it/s]Loading weights:  43%|████▎     | 351/824 [00:03<00:04, 107.78it/s]Loading weights:  44%|████▍     | 363/824 [00:03<00:04, 101.85it/s]Loading weights:  46%|████▌     | 376/824 [00:04<00:04, 107.40it/s]Loading weights:  47%|████▋     | 388/824 [00:04<00:04, 91.27it/s] Loading weights:  50%|████▉     | 411/824 [00:04<00:04, 100.66it/s]Loading weights:  51%|█████▏    | 424/824 [00:04<00:03, 105.40it/s]Loading weights:  57%|█████▋    | 472/824 [00:04<00:01, 187.84it/s]Loading weights:  64%|██████▎   | 524/824 [00:04<00:01, 267.13it/s]Loading weights:  70%|███████   | 579/824 [00:04<00:00, 338.06it/s]Loading weights:  77%|███████▋  | 632/824 [00:04<00:00, 388.70it/s]Loading weights:  84%|████████▎ | 690/824 [00:05<00:00, 425.05it/s]Loading weights:  91%|█████████▏| 752/824 [00:05<00:00, 474.86it/s]Loading weights:  98%|█████████▊| 810/824 [00:05<00:00, 500.72it/s]Loading weights: 100%|██████████| 824/824 [00:05<00:00, 153.33it/s]
+float32 model loaded in 9s, placement {'0': 14, '1': 27}
+  lora_r16_n8000_msa.jsonl: 1/6  6.7s
+  lora_r16_n8000_msa.jsonl: 2/6  4.7s
+  lora_r16_n8000_msa.jsonl: 3/6  10.9s
+  lora_r16_n8000_msa.jsonl: 4/6  6.6s
+  lora_r16_n8000_msa.jsonl: 5/6  7.7s
+  lora_r16_n8000_msa.jsonl: 6/6  7.9s
+fixed 6 in lora_r16_n8000_msa.jsonl (7.4 s/item)
+  lora_r16_n8000_msa.jsonl: 1/4  6.5s
+  lora_r16_n8000_msa.jsonl: 2/4  7.0s
+  lora_r16_n8000_msa.jsonl: 3/4  8.0s
+  lora_r16_n8000_msa.jsonl: 4/4  5.3s
+fixed 4 in lora_r16_n8000_msa.jsonl (6.7 s/item)
+fp32 fix done in 88s

@@ -1,0 +1,74 @@
+# Assignment 2 run configuration. One file, read by every script and notebook.
+# Values marked (tune) are starting points; tune them on the held-out split only
+# (CONTRACT.md, leakage rules). Never on dev or devtest.
+
+seed: 13
+tracks: [en, msa, arz, ajp]
+
+data:
+  repo: QCRI/MMCQA-SemEval27          # HF dataset, public, CC-BY-NC-4.0
+  text_dir: data/qa/mena              # {train,dev,devtest}_{track}.parquet
+  quality_flags: outputs/flags/quality_flags.csv
+  drop_flag: untranslated_answer      # 24 MSA train items, never trained on
+  image_archives:                     # unpack to images/<id>.jpg, same for all 4 tracks
+    train: archives/images_mena_train.zip      # 1.749 GB, 10,000 images
+    dev: archives/images_mena_dev.zip          # 0.183 GB
+    devtest: archives/images_mena_devtest.zip  # 0.187 GB
+  image_root: /tmp/mmcqa              # on Kaggle, outside /kaggle/working
+
+splits:
+  dir: assignment2/splits
+  heldout_n: 500                      # same ids in every track
+  lora_train_n: null                  # null = every non-held-out train id; set with make_splits.py --n
+
+model:
+  id: Qwen/Qwen2.5-VL-3B-Instruct
+  dtype: float16                      # T4 has no bfloat16
+  fp32_fallback: true                 # regenerate items whose fp16 answer is degenerate ("!!!!"), flag them
+  attn_implementation: sdpa
+
+lora:
+  r: 16                               # (tune)
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]  # language model only
+  freeze_vision_tower: true
+
+train:
+  lr: 1.0e-4                          # (tune)
+  lr_scheduler: cosine
+  warmup_ratio: 0.03
+  epochs: 1                           # (tune)
+  per_device_batch_size: 1
+  grad_accumulation: 16               # effective batch 16
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+  save_every_steps: 100               # optimizer steps between checkpoints
+  keep_last_ckpts: 2
+  log_every_steps: 10                 # train_log.csv row every N optimizer steps
+  # non-finite loss on a micro-batch: no backward for it, its id goes to skipped_items.csv.
+  # Abort if more than nan_max_frac of the last nan_window_micro micro-batches were skipped
+  # (800 = 50 optimizer steps x 16), or after max_scaler_skips_in_a_row GradScaler-skipped steps.
+  nan_window_micro: 800
+  nan_max_frac: 0.2
+  max_scaler_skips_in_a_row: 5
+  loss_on: answer_tokens_only         # prompt and image tokens masked out of the loss
+  # training images are capped lower than inference, to fit a T4
+  min_pixels: 100352                  # 128 * 28 * 28
+  max_pixels: 301056                  # 384 * 28 * 28
+
+inference:
+  decoding: greedy                    # do_sample=False
+  max_new_tokens: {en: 64, msa: 96, arz: 96, ajp: 96}
+  min_pixels: 200704                  # 256 * 28 * 28, as in Assignment 1 Baseline B
+  max_pixels: 602112                  # 768 * 28 * 28, as in Assignment 1 Baseline B
+  batch_size: 8
+
+scorer:
+  repo: https://github.com/mmcultureqa-semeval27/mmcultureqa
+  commit: 7ec66a47acb82195a288525560c4acb26cb8b7ba   # main on 2026-11-12
+  hub_model: jhu-clsp/mmBERT-base
+  hub_revision: c5955035435e2bf121cde7f3c8863ef52ff35d82
+  num_layers: 17
+  batch_size: 64
