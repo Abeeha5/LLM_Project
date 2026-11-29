@@ -43,3 +43,7 @@ adapter_final/
 ckpt-*/
 *.jpg
 exemplars/*.json
+
+# local assistant files, never committed
+.[Cc][Ll][Aa][Uu][Dd][Ee]/
+[Cc][Ll][Aa][Uu][Dd][Ee].md

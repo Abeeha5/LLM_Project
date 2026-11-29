@@ -1,6 +1,6 @@
 # MMCultureQA: SemEval-2027 Task 6, Subtask 2 (textual visual QA, en / msa / arz / ajp)
 
-**Team:** Group 3 (Humna Tariq, laibhnoor)
+**Team:** Group 3 (Humna Tariq, Abeha Hussain, Meerab Chaudhry, Laibh Noor)
 
 Open-ended answer generation for culturally grounded image questions from the MENA region, in four tracks:
 English (`en`), Modern Standard Arabic (`msa`), Egyptian Arabic (`arz`) and Levantine Arabic (`ajp`).
