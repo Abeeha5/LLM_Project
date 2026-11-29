@@ -37,4 +37,9 @@ kaggle_upload/
 # downloaded Kaggle output zips (the unzipped run records under kaggle_runs/ stay tracked)
 assignment2/kaggle_runs/**/*.zip
 data/
-__pycache__/
+
+# A3: Kaggle run folders, adapters, checkpoints, images, retrieved-exemplar files
+adapter_final/
+ckpt-*/
+*.jpg
+exemplars/*.json

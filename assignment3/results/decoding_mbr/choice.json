@@ -1,0 +1,10 @@
+{
+ "variant_scorer": "norm",
+ "choice": {
+  "en": "MBR S+B+G +R4",
+  "msa": "MBR S+B +R4",
+  "arz": "MBR S+B",
+  "ajp": "MBR S+B +R4"
+ },
+ "global": "MBR S+B +R4"
+}
