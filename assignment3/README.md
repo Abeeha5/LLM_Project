@@ -72,8 +72,11 @@ assignment3/
                   03_ralora_train.ipynb                      RA-LoRA training (4 tracks) + generation + scores
                   04_ralora_followup_devtest_analysis.ipynb  devtest generation, exports, similarity analysis
                   05_ralora_extra_seed.ipynb                 the same run with another training seed (SEED = 7 / 42)
+                  06_seed7_finish_ajp_beam4.ipynb            seed 7 only: finishes ajp beam-4 dev (cut off by the 05 deadline guard),
+                                                             float32 fix, re-scores all four tracks
   results/        decoding_mbr/   variant tables, per-item scores (dev, held-out)
                   ralora/         scores_final.csv, gain_by_similarity.csv, projected_devtest_gain.csv, per-item scores
+                  seeds/          scores_seed7_seed42.csv   dev BERTScore F1 of the extra seeds (T1, T2)
   predictions/    {dev,heldout,devtest}/ralora_r16_n8000[_beam4]_{track}.jsonl  (CONTRACT §3 schema)
                   mbr/            MBR selections (dev, held-out)
   submissions/    devtest_{track}/prediction.jsonl   leaderboard format {"id","answer"}, organisers' checker: format OK
@@ -95,6 +98,7 @@ Always run the smoke cells interactively first, then *Save & Run All (Commit)*.
 | 03_ralora_train | 01 (optional, for the A2 beam row) | 11.4 h (deadline-guarded) |
 | 04_ralora_followup_devtest_analysis | 03, 01 | 3.0 h |
 | 05_ralora_extra_seed | — | about 11 h per seed |
+| 06_seed7_finish_ajp_beam4 | output of the seed-7 run of 05 | 1.3 h |
 
 Kaggle-specific fixes are built in:
 - torchao is removed, because peft refuses torchao 0.10;
@@ -103,7 +107,9 @@ Kaggle-specific fixes are built in:
 
 ## Open items (A3)
 
-- **Repeated runs.** Seeds 7 and 42 of RA-LoRA, using `05_ralora_extra_seed.ipynb`. Report mean ± sd.
+- **Repeated runs.** Seeds 7 and 42 of RA-LoRA are done (`05_ralora_extra_seed.ipynb`; seed 7 needed
+  `06_seed7_finish_ajp_beam4.ipynb` for ajp beam-4 dev). Their dev scores are in `results/seeds/scores_seed7_seed42.csv`.
+  Still to do: aggregate seeds 13, 7 and 42 (mean ± sd, paired bootstrap vs A2).
 - **Error analysis.** A wrong-country check using dev metadata, plus a manual error taxonomy on a
   stratified sample.
 - **Official rescoring** of the final rows, and **fixing the A2 related-work citations** before the paper.
